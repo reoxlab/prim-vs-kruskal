@@ -1,0 +1,12 @@
+{
+  "zona": "centro de Morelia, radio 1300 m desde la Catedral",
+  "nodos_zona": 1493,
+  "aristas_zona": 2015,
+  "costo_km_prim": 57.419430000000006,
+  "costo_km_kruskal": 57.41943000000002,
+  "tramos_arbol": 1492,
+  "revisados_prim": 4030,
+  "revisados_kruskal": 1982,
+  "ms_prim": 2.8944400255568326,
+  "ms_kruskal": 1.802874030545354
+}
